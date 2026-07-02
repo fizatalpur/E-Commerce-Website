@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", sans-serif;
+  --color-spanish-gray: hsl(0 0% 60%);
+  --color-sonic-silver: hsl(0 0% 47%);
+  --color-eerie-black: hsl(0 0% 13%);
+  --color-salmon-pink: hsl(353 100% 78%);
+  --color-sandy-brown: hsl(29 90% 65%);
+  --color-bittersweet: hsl(0 100% 70%);
+  --color-ocean-green: hsl(152 51% 52%);
+  --color-davys-gray: hsl(0 0% 33%);
+  --color-cultured: hsl(0 0% 93%);
+  --color-onyx: hsl(0 0% 27%);
+  --radius-md: 10px;
+  --radius-sm: 5px;
+}
